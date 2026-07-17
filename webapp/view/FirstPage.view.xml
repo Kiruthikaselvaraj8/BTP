@@ -1,0 +1,21 @@
+<mvc:View controllerName="routingandnavdemo.controller.FirstPage"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+   <!--Page id="page" title="{i18n>FirstPage}">
+    <Button id="firstpgbtn" text="Go to Second page" press="Gotonext"> </Button>
+       </Page-->
+       <NavContainer id="navCon">
+       <pages>
+    <Page id="masterPage" title="First Page - Master Page">
+    <Button id="firstpgbtn" text="Go to Second Page" press="Gotonext"> </Button>
+       <footer><OverflowToolbar id="_IDGenOverflowToolbar"><Button id="_IDGenButton" text="Next Page" press="handleNav">
+           
+       </Button></OverflowToolbar></footer>
+    </Page>
+    <Page id="detailPage" title="First Page - Detail Page">
+      <Text id="_IDGenText2" text="This is the detail page"></Text>
+      <footer><OverflowToolbar id="_IDGenOverflowToolbar1"><Button id="_IDGenButton1" text="previous Page" press="handleNavprevious"></Button></OverflowToolbar></footer>
+    </Page>
+    </pages>
+  </NavContainer>
+</mvc:View>

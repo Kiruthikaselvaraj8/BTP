@@ -1,0 +1,20 @@
+<mvc:View controllerName="routingandnavdemo.controller.Productdetail"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+	xmlns:layout="sap.ui.layout"
+	xmlns:f="sap.ui.layout.form">
+    <Page id="Dpage" title="{i18n>ProductDetail}" showNavButton="true" navButtonPress="gotosecondpg">
+  <content>
+			<f:SimpleForm id="_IDGenSimpleForm1" title="Product Details">
+				<f:content>
+					<Label id="_IDGenLabel" text="Product ID"/>
+					<Text id="_IDGenText" text="{productId}" />
+					<Label id="_IDGenLabel1" text="Product Name"/>
+					<Text id="_IDGenText1" text="{productName}" />
+				</f:content>
+			</f:SimpleForm>
+			
+		</content>
+			
+        </Page>
+</mvc:View>

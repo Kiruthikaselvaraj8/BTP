@@ -1,0 +1,20 @@
+<mvc:View controllerName="routingandnavdemo.controller.SecondPage"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="2ndpage" title="{i18n>SecondPage}" showNavButton="true" navButtonPress="gotofirstpg">
+   <List
+		id="ShortProductList"
+		headerText="Products"
+		items="{
+			path: '/products',
+			sorter: {
+				path: 'productName'
+			}
+		}">
+		<items>
+			<StandardListItem id="_IDGenStandardListItem" 	type="Navigation"
+				title="{productName}" press="onSelectionChange"/>
+		</items>
+	</List>
+        </Page>
+</mvc:View>

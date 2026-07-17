@@ -1,0 +1,24 @@
+{
+		"products": [
+				{
+					"productId": 0,
+					"productName": "Product -A"
+				},
+				{
+					"productId": 1,
+					"productName": "Product -B"
+				},
+				{
+					"productId": 2,
+					"productName": "Product -C"
+				},
+				{
+					"productId": 3,
+					"productName": "Product -D"
+				},
+				{
+					"productId": 4,
+					"productName": "Product -F"
+				}
+			]
+}
